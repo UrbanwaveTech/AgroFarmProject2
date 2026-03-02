@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@media screen and (min-width:320px){
+
+body {
+    width: 430px;
+    height: 932px;
+
+    background: url(/images/Task6background.png);
+
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.interface {
+    position: relative;
+}
+
+.guide {
+
+    position: absolute;
+    font-size: 300%;
+    font-weight: bold;
+    margin-left: 20px;
+    top: 35%;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+
+}
+
+.btn1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+    gap: 15%;
+}
+
+#coconut {
+
+    background: linear-gradient(0deg, #9BFA00, #9BFA00),
+        linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0));
+
+    width: 203px;
+    height: 45px;
+    opacity: 1;
+    border-width: 1px;
+
+}
+
+#week {
+    background: lightsteelblue;
+
+    /* background: linear-gradient(0deg, #F8F7F0, #F8F7F0), */
+    /* linear-gradient(0deg, rgba(142, 167, 230, 0.79), rgba(116, 144, 216, 0.79)); */
+
+
+    width: 84px;
+    height: 45px;
+    opacity: 1;
+    border-width: 1px;
+
+
+}
+
+.maincontainer{
+    display: flex;
+    justify-content: center;
+}
+
+.herosection {
+    width: 366px;
+    height: 318px;
+    border-radius: 10px;
+    border-width: 1px;
+    opacity: 1;
+margin-top: 10%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;    */
+     /* align-items: center;    */
+    background: darkgoldenrod;
+    padding: 1%; 
+
+
+}
+
+.category {
+    display: flex;
+    /* display: flex; */
+}
+
+.text {
+    margin-top: 5%;
+
+}
+
+.fertilizer {
+
+    /* margin-top: 5%; */
+    /* gap: 5%;  */
+
+}
+/* .coconut{
+    margin-left: %;
+} */
+
+.ratio {
+    margin-left: 35%;
+    /* gap: 10%; */
+    margin-top: 5%;
+}
+
+.bag {
+    width: 107px;
+    height: 96px;
+    opacity: 1;
+
+
+}
+
+.apply {
+    /* margin-top: 5%; */
+}
+
+.subtext {
+     margin-top: 10%; 
+}
+
+
+.btn2 {
+    display: flex;
+     margin-left: 30%; 
+    margin-top: 5%; 
+
+}
+
+input {
+    display: flex;
+    height: 50px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: none;
+    padding: 4%;
+}
+
+#inquiry {
+    background: green;
+    border: none;
+    width: 100px;
+    height: 50px;
+    opacity: 1;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+}
+
+.btn3 {
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+    gap: 18%;
+}
+
+#previous {
+    display: flex;
+    align-items: center;
+    padding: 2%;
+    gap: 5%;
+    background: lightcoral;
+    width: 145px;
+    height: 45px;
+    border-radius: 10px;
+    border-width: 1px;
+    opacity: 1;
+
+
+
+}
+
+#next {
+    background: linear-gradient(0deg, #2ED653, #2ED653),
+        linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0));
+    display: flex;
+    align-items: center;
+    padding: 2%;
+    gap: 5%;
+    width: 145px;
+    height: 45px;
+    border-radius: 10px;
+    border-width: 1px;
+    opacity: 1;
+
+}
+a{
+    text-decoration: none;
+}
+
+
+
+
+footer {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5%;
+
+}
+
+.iconmoon {
+    margin-top: 2%;
+
+}
+
+.solar {
+    margin-top: 2%;
+
+}
+
+
+
+    
+}

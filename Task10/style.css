@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+
+body{
+    background: whitesmoke;
+  width: 430px;
+  height: 932px;
+}
+
+.maincontainer{
+
+    display: flex;
+    justify-content: center;
+    gap: 1%; 
+    
+}
+
+.container {
+ background: white;
+
+    display: flex;  
+     align-items: center;   
+    width: 404px; 
+    height: 78px;
+    border-radius: 20px;
+    opacity: 1;
+    gap: 1%;   
+     margin-top: 10%; 
+
+   
+}
+
+.arrow{
+    font-size: 200%;
+    margin-left: 4%;
+    margin-top: 2%;
+}
+
+.back{
+    font-size: 200%;
+}
+
+.marketplace{
+    
+
+}
+.green{
+    display: flex;
+    justify-content: center;
+    margin-top: 40%;
+}
+
+.pay{
+    display: flex; 
+     justify-content: center; 
+
+}
+
+button{
+    background: black;
+    color: white;
+    font-size: 200%;
+    border: none;
+
+      width: 352px;   
+        height: 54px;
+            margin-top: 30%;
+            opacity: 1;
+
+
+
+
+
+}
+
+a{
+    text-decoration: none;
+}
+
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10%;
+}
+
+.iconmoon{
+    margin-top: 2%;
+
+}
+.solar{
+    margin-top: 2%;
+
+}
+
+    
+}
+
+

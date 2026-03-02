@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+@media screen and (Min-width:320px) {
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center;  */
+        align-items: center;
+        width: 430px;
+        height: 932px;
+        background: url(/images/Firstbackgroundimage.png);
+        background-size: 100% 100%;
+        border: 2px solid peachpuff;
+
+
+    }
+
+
+
+    h1 {
+        color: white;
+        margin-top: 50%;
+    }
+
+    .yellow {
+        color: yellow;
+    }
+
+
+    .agrologo {
+        margin-top: 20%;
+        line-height: 100%;
+        /* right: 2%;  */
+    }
+
+    .agro  {
+        color: white;
+        margin-top: 30%;
+        font-weight: bold;
+    }
+
+    a{
+    text-decoration: none;
+}
+
+}

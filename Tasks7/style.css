@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+
+
+
+body {
+    background: url(/images/Task6background.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 932px;
+    /* width: 450px; */
+}
+
+.featured {
+    display: flex;
+    gap: 4%;
+    padding: 5%;
+    /* padding: 2%; */
+
+
+}
+
+.text {
+    font-size: 120%;
+    font-weight: bold;
+}
+
+.btn {
+    display: flex;
+    gap: 2%;
+
+}
+
+#green {
+    background: #49A760;
+    width: 66px;
+    height: 27px;
+    border-radius: 10px;
+    border: none;
+
+    /* background: green; */
+
+}
+
+#white {
+    width: 69px;
+    height: 26px;
+    border-radius: 10px;
+    border-width: 1px;
+    opacity: 1;
+
+
+}
+
+#white1 {
+    width: 62px;
+    height: 26px;
+    border-radius: 10px;
+    border-width: 1px;
+    opacity: 1;
+
+}
+
+
+
+.fertilizers {
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.fainttext {
+    text-transform: uppercase;
+    opacity: 40%;
+    margin-top: 25%;
+
+}
+
+h3 {
+    font-size: 200%;
+    margin-top: 3%;
+
+}
+
+h4 {
+    color: green;
+    font-size: 200%;
+    margin-top: 8%;
+}
+
+.fertilizer {
+    display: flex;
+    justify-content: center;
+    background: #FFFFFF;
+    ;
+    border: 2px solid whitesmoke;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 5%;
+
+
+}
+
+
+
+.subfertilizer {
+    padding: 10px;
+
+
+}
+
+
+
+
+.organic {
+    display: flex;
+    flex-direction: column;
+    ;
+
+    gap: 3%;
+}
+
+#shop {
+    display: flex;
+    background: none;
+
+    border: 2px solid #F7C35F;
+    border-radius: 30px;
+    width: 150px;
+    align-items: center;
+    padding: 5%;
+    gap: 30px;
+
+}
+
+.fertilizera {
+    display: flex;
+    background: #FFFFFF;
+
+    ;
+    justify-content: center;
+    background: #FFFFFF;
+    ;
+    border: 2px solid whitesmoke;
+    border-radius: 10px;
+    margin-top: 10%;
+}
+
+
+.organica {
+    display: flex;
+    flex-direction: column;
+    ;
+
+    margin-bottom: 10%;
+    gap: 5%;
+}
+
+.npk1 {
+    margin-top: 9%;
+}
+
+
+#shop2 {
+    display: flex;
+    border: 2px solid #F7C35F;
+    border-radius: 30px;
+    width: 150px;
+    align-items: center;
+    padding: 5%;
+    gap: 30px;
+    /* margin-top: 50%; */
+
+
+}
+
+
+
+
+
+
+.fertilizerb {
+    display: flex;
+    justify-content: center;
+    background: #FFFFFF;
+    ;
+    border: 2px solid whitesmoke;
+    padding: 25px;
+    gap: 10%;
+    /* border-radius: 10px; */
+
+
+
+}
+
+
+.organicb {
+    display: flex;
+    flex-direction: column;
+
+    /* justify-content: space-between;  */
+    /* margin-top: 15%;  */
+    /* margin-bottom: 10%; */
+    /* gap: 1%;    */
+    margin-top: 15%;
+
+}
+
+.npk2 {
+    height: 135px;
+    margin-top: 34%;
+}
+
+a{
+    text-decoration: none;
+}
+
+    
+}

@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen  and (min-width:320px){
+
+
+.container3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: url(/images/Firstbackgroundimage.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    width: 430px;
+    height: 932px;
+    gap: 2%;
+}
+
+.agrofarm4{
+    margin-top: 10%;
+}
+
+.question {
+    color: white;
+}
+
+.yellow {
+    color: yellow;
+}
+
+.question2 {
+    color: white;
+}
+
+.username {
+    display: flex;
+    gap: 5%;
+    margin-top: 20%;
+
+
+}
+
+.user {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    color: black;
+    width: 300px;
+    padding: 15px;
+    border-radius: 40px;
+
+}
+
+
+#login{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: yellow;
+    color: black;
+    width: 35%;
+    border-radius: 40px;
+    border: none;
+    width: 200px;
+    padding: 15px;
+    margin-top: 20%;
+
+
+
+}
+
+.logtext{
+    font-size: 200%;
+
+}
+
+a{
+    text-decoration: none;
+}
+    
+}
+
+

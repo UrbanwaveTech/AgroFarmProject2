@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+
+
+
+    body {
+
+        background: url(/images/Task6background.png);
+
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    .interface {
+        position: relative;
+    }
+
+    .guide {
+
+        position: absolute;
+        font-size: 300%;
+        font-weight: bold;
+        margin-left: 20px;
+        top: 35%;
+
+    }
+
+    .bg {
+
+
+        /* position: relative;  */
+    }
+
+    .details {
+        background: #4BAF47;
+
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 338px;
+        height: 80px;
+        left: 118px;
+        border-radius: 10px;
+        opacity: 1;
+        border-width: 1px;
+        margin-top: 15%;
+
+
+    }
+
+    .details1 {
+        background: #4BAF47;
+
+        display: flex;
+        /* justify-content: space-around; */
+        align-items: center;
+        padding: 4%;
+        width: 338px;
+        height: 80px;
+        /* left: 118px; */
+        border-radius: 10px;
+        opacity: 1;
+        border-width: 1px;
+        position: relative;
+        margin-top: 15%;
+        /* margin-left: 10px; */
+
+        /* gap:70% ; */
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+        /* justify-content: center;  */
+        align-items: center;
+    }
+
+    /* .pointer {
+        width: 23.33333396911621 px;
+        height: 13.333333015441895 px;
+        left: 16.33px;
+        opacity: 1;
+
+        /* width:4px; */
+
+
+
+ p {
+    color: white;
+    font-size: 150%;
+}
+
+.rectangle {
+    position: absolute;
+    z-index: 1;
+    margin-left: 235px;
+    margin-top: 20px;
+}
+
+.line {
+    position: absolute;
+    z-index: 2;
+    margin-top: 45px;
+    margin-left: 245px;
+}
+
+.figure{
+    position: absolute;
+    margin-left: 245px; 
+    z-index: 3;
+}
+
+.submit {
+
+    display: flex;
+    justify-content: center;
+    /* align-items: center;  */
+}
+
+
+button {
+    background: linear-gradient(0deg, #FAFF00, #FAFF00),
+        linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0));
+    width: 200px;
+    height: 60.5px;
+    /* top: 544px; */
+    /* margin-left: 150px; */
+    border-radius: 10px;
+    opacity: 1;
+    border-width: 5px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    justify-content: center;
+    font-size: 150%;
+    margin-top: 20%;
+
+
+}
+
+a{
+    text-decoration: none;
+}
+
+footer {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5%;
+
+}
+
+.iconmoon {
+    margin-top: 2%;
+
+}
+
+.solar {
+    margin-top: 2%;
+
+}
+
+}

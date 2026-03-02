@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+
+    .payments{
+         display: flex;
+        flex-direction: column;
+        justify-content: center; 
+        align-items: center; 
+    }
+
+body {
+    background: #A1C38D;
+     height: 932px; 
+    width: 430px;  
+
+}
+.paymentsection{
+    
+    /* padding: 10px; */
+     /* margin-left: 10px;   
+     display: flex; 
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+.payment {
+    display: flex;
+    background: white;
+    width: 404px; 
+    height: 155px;
+    border-radius: 20px;
+    opacity: 1;
+    gap: 30%;
+    margin-top: 10%;
+
+
+}
+
+.arrow {
+    font-size: 200%;
+    font-weight: bolder;
+    margin-top: 5%;
+}
+
+.paymentp {
+    display: flex;
+    justify-content: center;
+    margin-top: 15%;
+    font-size: 200%;
+}
+
+.category {
+    background: #FEFEFE;
+/* margin-left: 10px; */
+    width: 380px;
+    /* left: 24px; */
+    border-radius: 10px;
+    opacity: 1;
+    margin-top: 10%;
+
+}
+
+.subcategories {
+    display: flex;
+    /* justify-content: center;     */
+    padding: 8px;
+    /* gap: 150px;  */
+}
+
+.bold{
+    font-weight: bold;
+}
+.faint1 {
+    opacity: 60%;
+    margin-left: 150px;
+}
+
+.faint2 {
+    opacity: 60%;
+    margin-left: 190px;
+
+}
+
+.nofaint {
+    margin-left: 180px;
+
+}
+
+.faint3 {
+    opacity: 60%;
+    margin-left: 200px;
+
+}
+.digitalcard{
+    margin-left: 10px;
+}
+
+.card {
+
+
+    background: #FEFEFE;
+    border-radius: 10px;
+    width: 380px;
+    height: 160px;
+    margin-top: 10%;
+    position: relative;
+    
+
+}
+
+.cardmain {
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    margin-left: 10px;
+
+}
+
+.total {
+    background: #F4F4F4;
+    border-radius: 10px;
+    width: 334px;
+    height: 89px;
+    border-radius: 8px;
+    opacity: 1;
+    top: 30%;
+    padding: 35px;
+    position: absolute;
+    font-size: 100%;
+    font-weight: bold;
+    margin-left: 20px;
+
+}
+
+.contactsection{
+    margin-left: 10px;
+}
+
+.contact {
+    background: #F4F4F4;
+    display: flex;
+    width: 376px;
+    height: 61px;
+    border-radius: 50px;
+    opacity: 1;
+    margin-top: 10%;
+    padding: 3%;
+    gap: 180px; 
+    /* margin-left: 20px; */
+    margin-top: 5%;
+
+}
+
+.seller {
+    margin-top: 3%;
+    margin-left: 5px;
+
+}
+
+.phone {
+    margin-top: 2%;
+}
+
+.shipping{
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    margin-top: 5%;
+}
+.shippingtext{
+
+}
+
+
+button{
+    display: flex;
+justify-content: center; 
+background: #EB8E19;
+color: white;
+    width: 379px;
+height: 54px;
+border-radius: 17.39px;
+opacity: 1;
+border-width: 1px;
+font-size: 200%;
+margin-top: 5%;
+margin-left: 10px;
+
+}
+
+a{
+    text-decoration: none;
+}
+
+    
+}

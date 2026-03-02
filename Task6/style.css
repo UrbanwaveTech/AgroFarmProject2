@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px){
+
+body {
+    background: url(/images/Task6background.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 932px;
+    width: 430px;
+}
+
+
+
+.container1 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.background img {
+    width: 505px;
+    height: 275px;
+    border-bottom-left-radius: 70px;
+
+
+}
+
+.content {
+    display: flex;
+    position: absolute;
+    margin-top: 30%;
+      left: 25px;   
+      gap: 170px;  
+
+}
+
+.hitext {
+    margin-top: 8%;
+    
+}
+
+
+h1 {
+    color: white;
+    font-weight: bolder;
+    font-size: 200%;
+}
+
+.dashboard {
+    margin-top: 25%;
+    font-size: 150%;
+    color: white;
+}
+
+.farmerhat img {
+    width: 70%; 
+    margin-top: 55%; 
+}
+
+.searchcontainer {
+
+    padding: 10px;
+
+}
+
+.search {
+    background: linear-gradient(0deg, #EEC044, #EEC044),
+        linear-gradient(0deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0));
+    ;
+    display: flex;  
+     justify-content: space-around;   
+    align-items: center;  
+    width: 70 px; 
+    height: 86px;   
+    border-radius: 10px; 
+    margin-top: 5%;
+     
+
+
+}
+
+
+.searchp {
+    color: white;
+    font-size: 150%;
+}
+
+.herosection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     margin-top: 10%; 
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    gap: 10%;
+}
+
+.article {
+    position: relative;
+}
+
+.text {
+    position: absolute;
+    left: 30%;
+    top: 80%;
+    font-weight: bolder;
+}
+
+footer{
+    background: white;
+    display: flex;
+    justify-content:space-between ;
+    margin-top: 5%;
+}
+
+.iconmoon{
+    margin-top: 2%;
+
+}
+.solar{
+    margin-top: 2%;
+
+}
+
+a{
+    text-decoration: none;
+}
+    
+
+}

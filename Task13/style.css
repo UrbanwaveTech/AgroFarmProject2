@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+@media screen and (min-width:320px) {
+
+    body {
+        width: 430px; 
+        height: 932px; 
+
+    }
+
+
+    .interface {
+        position: relative;
+    }
+
+    .intro {
+        display: flex;
+        position: absolute;
+        margin-top: 25%;
+        margin-left: 10px;
+
+    }
+
+    h1 {
+        color: white;
+    }
+
+    .biopic img {
+        width: 60%;
+        margin-left: 300%;
+    }
+
+    .maincontainer {
+        justify-content: center;
+        background: url(/images/Storeselectorbg.png);
+
+    }
+
+    .hero {
+        display: flex;
+        align-items: center;
+    }
+
+    .article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        margin-top: 20%;
+    }
+
+    .services {
+
+        z-index: 3;
+
+    }
+
+    
+
+    .darkgreen {
+        background: #023400;
+        width: 171px;
+        height: 144px;
+        border-radius: 10px;
+        position: absolute;
+        z-index: 1;
+        margin-top: 18%;
+
+
+
+    }
+
+    .blue {
+        background: #3B38CE;
+        width: 171px;
+        height: 144px;
+        border-radius: 10px;
+        position: absolute;
+        z-index: 1;
+        margin-top: 22%;
+
+
+
+    }
+
+    .lightgreen {
+        background: #008926;
+        width: 171px;
+        height: 144px;
+        border-radius: 10px;
+        position: absolute;
+        z-index: 1;
+        margin-top: 18%;
+
+
+
+    }
+
+    .lightbrown {
+        background: #AF4747;
+        width: 171px;
+        height: 144px;
+        border-radius: 10px;
+        position: absolute;
+        z-index: 1;
+        margin-top: 18%;
+
+
+
+    }
+
+    .storecontainer1 {
+        display: flex;
+        justify-content: center;
+        gap: 40%;
+
+    }
+
+    .store {
+        display: flex;
+        align-items: center;
+        gap: 25%;
+
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 5%;
+    }
+
+    .iconmoon {
+        margin-top: 2%;
+
+    }
+
+    .solar {
+        margin-top: 2%;
+
+    }
+    a{
+    text-decoration: none;
+}
+
+
+
+}

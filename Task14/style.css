@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+    .intro {}
+
+    .wheat {
+        position: relative;
+
+    }
+
+    .faceicon {
+        position: absolute;
+        top: 45%;
+        margin-left: 70%;
+
+    }
+
+    .order {
+        display: flex;
+        gap: 20%;
+        font-size: 110%;
+    }
+
+    .arrow {
+        margin-left: 3%;
+        font-size: 200%;
+        margin-top: 2%;
+    }
+
+    .icon {
+        background: #EEC044;
+        width: 13.5px;
+        height: 13.5px;
+        border-radius: 70%;
+    }
+
+   .mainorder{
+    display: flex;
+    justify-content: center;
+   }
+
+    .suborder {
+        display: flex;
+
+        flex-direction: column;
+        align-items: center;
+        background: whitesmoke;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 370px;
+        height: 585px;
+        opacity: 1;
+
+    }
+
+    .bags {
+        display: flex;
+        align-items: center;
+        border: 1px solid black;
+        gap: 10%;
+        width: 310px; 
+        height: 112.5px;
+        border-radius: 10px;
+        opacity: 1;
+        padding: 6%;  
+        margin-top: 8%;
+        
+
+    }
+
+    .npk img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .amal {
+        display: flex;
+        font-weight: bold;
+        gap: 5%;
+        margin-top: 5%;
+    }
+
+    .bold {
+        font-weight: bold;
+        margin-top: 5%;
+    }
+
+    .phone {
+        display: flex;
+        margin-left: 80%;
+
+
+    }
+
+    .opacity {
+        opacity: 50%;
+        margin-top: 3%;
+    }
+
+    .opacity1 {
+        opacity: 50%;
+    }
+
+     footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 5%;
+    }
+
+    .iconmoon {
+        margin-top: 2%;
+
+    }
+
+    .solar {
+        margin-top: 2%;
+
+    }
+
+    a{
+    text-decoration: none;
+}
+
+}

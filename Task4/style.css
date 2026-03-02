@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+
+
+    .container2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* gap: 10%;  */
+        background: url(/images/Firstbackgroundimage.png);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 430 px;
+        height: 932px;
+        opacity: 1;
+        gap: 3%;
+
+
+    }
+
+    .agrofarm3 {
+        margin-top: 10%;
+
+    }
+
+    h1 {
+        color: yellow;
+        font-weight: bold;
+
+    }
+
+    .choose {
+        color: white;
+        font-weight: bold;
+
+    }
+
+    .menu {
+        margin-top: 10%;
+    }
+
+    .faces {
+        display: flex;
+        gap: 20%;
+
+    }
+
+    .farmer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #farmer {
+        background: bisque;
+        color: black;
+        font-weight: bold;
+        width: 100px;
+        padding: 10%;
+        border-radius: 15px;
+        border: none;
+        font-weight: bold;
+    }
+
+    .p2 {
+        color: white;
+        margin-top: 4%;
+        font-weight: bold;
+
+    }
+
+    #discover {
+        background: yellow;
+        color: black;
+        border-radius: 10px;
+        border: none;
+        margin-top: 2%;
+        font-weight: bold;
+        width: 144px;
+        height: 39px;
+        border-radius: 10px;
+        opacity: 1;
+
+
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+}

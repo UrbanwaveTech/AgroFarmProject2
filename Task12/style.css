@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width:320px) {
+
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: url(/images/Firstbackgroundimage.png);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        width: 430px;
+        height: 932px;
+        /* justify-content: space-around; */
+        /* gap: 10%;  */
+    }
+
+
+    .logo {
+        display: flex;
+        justify-content: center;
+        gap: 10%;
+        margin-top: 20%;
+    }
+
+    .agrologo {
+        width: 15%;
+    }
+
+    h1 {
+        color: yellow;
+        /* margin-top: 10%; */
+    }
+
+    .farmer {
+        margin-top: 10%;
+
+    }
+
+    #dealer {
+        background: bisque;
+        color: black;
+        width: 195px;
+        /* padding: 2%; */
+        border-radius: 10px;
+        border: 3px solid black;
+        margin-top: 20%;
+        font-weight: bolder;
+        height: 52px;
+
+    }
+
+    #started {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: yellow;
+        /* width: 30%; */
+        padding: 1%;
+        border-radius: 15px;
+        border: 3px solid black;
+        border: none;
+        gap: 7%;
+        margin-top: 60%;
+        font-weight: bolder;
+        width: 226px;
+        height: 52px;
+        opacity: 1;
+
+
+
+    }
+
+    .Pfarmer {
+        margin-top: 3%;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+}
